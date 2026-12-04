@@ -1,0 +1,19 @@
+{
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "jest": true
+  },
+  "extends": ["react-app", "react-app/jest"],
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  },
+  "globals": {
+    "cy": "readonly",
+    "Cypress": "readonly"
+  },
+  "rules": {
+    "no-unused-vars": "warn"
+  }
+}

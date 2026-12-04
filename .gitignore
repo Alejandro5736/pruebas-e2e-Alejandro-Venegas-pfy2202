@@ -1,0 +1,26 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.js
+
+# Cobertura de pruebas (Jest)
+/coverage
+
+# Artefactos de Cypress (capturas y videos si se ejecutan en modo headless)
+/cypress/videos
+/cypress/screenshots
+
+# Build de producción
+/build
+
+# Archivos de entorno y sistema
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
